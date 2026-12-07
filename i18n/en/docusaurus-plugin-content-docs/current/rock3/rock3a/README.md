@@ -41,7 +41,7 @@ sidebar_position: 1
     </tr>
     <tr>
         <td align="center">Storage</td>
-        <td align="center">eMMC on Board：0/8/16/32/64 GB<br/>microSD Card</td>
+        <td align="center">eMMC on Board：0/8/16/32/64 GB<br/>microSD Card<br/>SPI NOR flash (V1.31 schematic): 128 Mbit (16 MiB)</td>
     </tr>
     <tr>
         <td align="center">Display</td>

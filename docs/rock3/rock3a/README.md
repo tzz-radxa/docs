@@ -41,7 +41,7 @@ sidebar_position: 1
     </tr>
     <tr>
         <td align="center">存储</td>
-        <td align="center">板载 eMMC 模块：0/8/16/32/64 GB<br/>microSD 存储卡</td>
+        <td align="center">板载 eMMC 模块：0/8/16/32/64 GB<br/>microSD 存储卡<br/>SPI NOR Flash：128 Mbit（16 MiB，V1.31 原理图）</td>
     </tr>
     <tr>
         <td align="center">显示</td>
