@@ -88,9 +88,11 @@ When debugging RKISP effects on an RK356X platform with a Debian12 system, you n
 
   [Radxa CM3 IO Board V1.1 2D DXF](https://dl.radxa.com/cm3/io_board/CM3_IO_V1.1_2D_dxf_20211208.zip)
 
-- GENERAL PARAMETERS OF THE PCB DESIGN
+- Carrier Board PCB Design Files
 
-  [B2B Connector Param](https://dl.radxa.com/cm3/io_board/radxa_cm3_io_board_b2b_connector_20230718.asc)
+  [Radxa CM3 IO Board V1.36 editable Altium PCB project (`.PrjPcb` and `.PcbDoc`)](https://github.com/radxa/radxa-som-projects/tree/main/cm3/radxa-cm3-io-board-v1360/altium/radxa_cm3_io_board_v1360_pcb_layout)
+
+  [Board-to-board (B2B) connector PCB design reference (PADS ASCII `.asc`)](https://dl.radxa.com/cm3/io_board/radxa_cm3_io_board_b2b_connector_20230718.asc)
 
 - 3D
 

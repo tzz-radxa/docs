@@ -40,9 +40,12 @@ Android:
 百度网盘分享链接会定期更新镜像文件，推荐通过百度网盘下载获取最新镜像。
 
 **版本说明：**
+
 - **R 版本**：经过测试的稳定版本，推荐使用
 - **T 版本**：测试版本（仅用于评估）
+
 :::
+
 - [百度网盘下载（radxa-cm3-io）](https://pan.baidu.com/s/56vG8RCxe-5T_27AWQcREGA#list/path=%2Fsharelink3108273493-988411983016443%2Fimage-release%2Fradxa-cm3-io&parentPath=%2Fsharelink3108273493-988411983016443)
 - [百度网盘下载（radxa-cm3-rpi-cm4-io）](https://pan.baidu.com/s/56vG8RCxe-5T_27AWQcREGA#list/path=%2Fsharelink3108273493-988411983016443%2Fimage-release%2Fradxa-cm3-rpi-cm4-io&parentPath=%2Fsharelink3108273493-988411983016443)
 - [百度网盘下载（radxa-cm3-sodimm-io）](https://pan.baidu.com/s/56vG8RCxe-5T_27AWQcREGA#list/path=%2Fsharelink3108273493-988411983016443%2Fimage-release%2Fradxa-cm3-sodimm-io&parentPath=%2Fsharelink3108273493-988411983016443)
@@ -101,9 +104,11 @@ Android:
 
   [Radxa CM3 IO Board V1.1 2D DXF](https://dl.radxa.com/cm3/io_board/CM3_IO_V1.1_2D_dxf_20211208.zip)
 
-- GENERAL PARAMETERS OF THE PCB DESIGN
+- 载板 PCB 设计文件
 
-  [B2B Connector Param](https://dl.radxa.com/cm3/io_board/radxa_cm3_io_board_b2b_connector_20230718.asc)
+  [Radxa CM3 IO Board V1.36 可编辑 Altium PCB 工程（`.PrjPcb` 和 `.PcbDoc`）](https://github.com/radxa/radxa-som-projects/tree/main/cm3/radxa-cm3-io-board-v1360/altium/radxa_cm3_io_board_v1360_pcb_layout)
+
+  [板对板（B2B）连接器 PCB 设计参考文件（PADS ASCII `.asc`）](https://dl.radxa.com/cm3/io_board/radxa_cm3_io_board_b2b_connector_20230718.asc)
 
 - 3D 图
 
